@@ -1,0 +1,11 @@
+# Ignore ROM files
+*.nds
+*.7z
+*.zip
+*.rar
+
+# Ignore ROM folders if any
+rom/
+roms/
+ROM/
+ROMs/
