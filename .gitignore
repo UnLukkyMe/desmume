@@ -1,4 +1,4 @@
-# ROMs (never upload)
+# Never upload ROMs
 Roms/
 roms/
 ROMs/
@@ -8,12 +8,8 @@ ROM/
 *.7z
 *.rar
 
-# Optional: ignore emulator executables/binaries
-*.exe
-desmume
-
-# Optional: ignore screenshots (if you don't want them synced)
+# Optional: ignore screenshots
 Screenshots/
 
-# Optional: ignore cache/db if you want cleaner repo
+# Optional: ignore emulator cache/db
 desmume.ddb
