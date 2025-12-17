@@ -1,0 +1,19 @@
+# ROMs (never upload)
+Roms/
+roms/
+ROMs/
+ROM/
+*.nds
+*.zip
+*.7z
+*.rar
+
+# Optional: ignore emulator executables/binaries
+*.exe
+desmume
+
+# Optional: ignore screenshots (if you don't want them synced)
+Screenshots/
+
+# Optional: ignore cache/db if you want cleaner repo
+desmume.ddb
