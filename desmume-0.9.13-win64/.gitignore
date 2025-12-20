@@ -1,0 +1,15 @@
+# Never upload ROMs
+Roms/
+roms/
+ROMs/
+ROM/
+*.nds
+*.zip
+*.7z
+*.rar
+
+# Optional: ignore screenshots
+Screenshots/
+
+# Optional: ignore emulator cache/db
+desmume.ddb
