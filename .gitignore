@@ -1,11 +1,15 @@
-# Ignore ROM files
+# Never upload ROMs
+Roms/
+roms/
+ROMs/
+ROM/
 *.nds
-*.7z
 *.zip
+*.7z
 *.rar
 
-# Ignore ROM folders if any
-rom/
-roms/
-ROM/
-ROMs/
+# Optional: ignore screenshots
+Screenshots/
+
+# Optional: ignore emulator cache/db
+desmume.ddb
